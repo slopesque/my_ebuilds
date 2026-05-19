@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>metz.clement@gmail.com</email>
+		<name>Clément Metz</name>
+	</maintainer>
+	<upstream>
+		<bugs-to>https://github.com/mccreemainwoody/hypryaml/issues</bugs-to>
+		<remote-id type="github">mccreemainwoody/hypryaml</remote-id>
+	</upstream>
+</pkgmetadata>
