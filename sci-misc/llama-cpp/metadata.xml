@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+    <maintainer type="person">
+        <email>metz.clement@gmail.com</email>
+        <name>Clément Metz</name>
+    </maintainer>
+    <use>
+        <flag name="werror">
+            Build with warnings as errors. Heavily discouraged.
+        </flag>
+
+        <flag name="blis">
+            Build GGML with BLIS support
+        </flag>
+        <flag name="cuda">
+            Build GGML with CUDA support
+        </flag>
+        <flag name="cpu">
+            Build GGML with CPU support (for model inference).
+        </flag>
+        <flag name="flexiblas">
+            Build GGML with FlexiBLAS support
+        </flag>
+        <flag name="openblas">
+            Build GGML with OpenBLAS support
+        </flag>
+        <flag name="opencl">
+            Build GGML with OpenCL support
+        </flag>
+        <flag name="openmp">
+            Build GGML with OpenMP support. Required to use multi-threading
+            during model inference using CPU (you probably want this)
+        </flag>
+        <flag name="openssl">
+            Build GGML with OpenSSL support. Required to download and run
+            models directly from Hugging Face using HTTPS
+        </flag>
+        <flag name="openvino">
+            Build GGML with OpenVINO support
+        </flag>
+        <flag name="vulkan">
+            Build GGML with Vulkan support
+        </flag>
+        <flag name="rocm">
+            Build GGML with ROCm support
+        </flag>
+        <flag name="rpc">
+            Build GGML with Remote Procedure Call support. Required to
+            operate GGML as a model inference worker over a
+            network for distributed computing
+        </flag>
+        <flag name="wmma">
+            Build GGML with ROCm with Wave Matrix Multiply Accumulate Flash
+            Attention support. Requires the rocm USE flag
+        </flag>
+
+        <flag name="app">
+            Build llama.cpp with llama binary (CLI interface for all tools).
+            Requires the tools flag
+        </flag>
+        <flag name="common">
+            Build llama.cpp with examples. Not needed if you only need the
+            libllama library
+        </flag>
+        <flag name="examples">
+            Build llama.cpp with sample application binaries.
+        </flag>
+        <flag name="mtmd">
+            Build llama.cpp with multimodal model architecture support.
+            Required to run models supporting images and audio IO.
+        </flag>
+        <flag name="server">
+            Build llama.cpp with llama-server (OpenAPI-compatible REST API
+            binary).
+        </flag>
+        <flag name="tests">
+            Build llama.cpp with project testsuite.
+        </flag>
+        <flag name="tools">
+            Build llama.cpp with tool utilities (i.e. llama-quantize...).
+        </flag>
+        <flag name="ui">
+            Build llama.cpp with llama-server's integrated web-UI. Requires
+            the server flag.
+        </flag>
+    </use>
+    <upstream>
+        <bugs-to>
+            https://github.com/mccreemainwoody/hypryaml/issues
+        </bugs-to>
+        <remote-id type="github">
+            ggml-org/llama.cpp
+        </remote-id>
+    </upstream>
+</pkgmetadata>
