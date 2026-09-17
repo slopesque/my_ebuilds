@@ -14,12 +14,12 @@ DESCRIPTION="Port of Facebook's LLaMA model in C/C++"
 HOMEPAGE="https://github.com/ggml-org/llama.cpp"
 
 if [[ ${PV} == *9999* ]]; then
-    inherit git-r3
-    EGIT_REPO_URI="https://github.com/ggml-org/llama.cpp.git"
+	inherit git-r3
+	EGIT_REPO_URI="https://github.com/ggml-org/llama.cpp.git"
 else
-    REMOTE_PV="b${PV#0_pre}"
-    SRC_URI="https://github.com/ggml-org/llama.cpp/archive/refs/tags/${REMOTE_PV}.tar.gz"
-	S="${WORKDIR}/llama.cpp-${REMOTE_PV}"
+	REMOTE_PV="v${PV}"
+	SRC_URI="https://github.com/ggml-org/llama.cpp/archive/refs/tags/${REMOTE_PV}.tar.gz -> ${P}.tar.gz"
+	S="${WORKDIR}/llama.cpp-${PV}"
 fi
 
 SRC_URI+="
